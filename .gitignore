@@ -1,0 +1,156 @@
+# ============================================
+# PYTHON
+# ============================================
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Distribuições / empacotamento
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Arquivos de ambiente virtual
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.venv/
+
+# Arquivos de cache do pytest
+.pytest_cache/
+.pytest_cache/
+
+# Arquivos de cobertura de testes
+.coverage
+.coverage.*
+.htmlcov/
+.tox/
+.nox/
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+
+# Arquivos do mypy (type checker)
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+
+# ============================================
+# EDITORES E IDE
+# ============================================
+
+# VS Code
+.vscode/
+.history/
+*.code-workspace
+
+# PyCharm
+.idea/
+*.iml
+.idea_modules/
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+*~
+
+# Emacs
+*~
+\#*\#
+.\#*
+
+# ============================================
+# BANCO DE DADOS E ARQUIVOS DE DADOS
+# ============================================
+
+# Arquivos locais do banco (se não for usar)
+*.db
+*.sqlite
+*.sqlite3
+
+# Arquivos de backup do PostgreSQL
+*.backup
+*.sql
+
+# Arquivos CSV gerados (se tiver)
+*.csv
+*.xlsx
+*.xls
+
+# ============================================
+# AMBIENTE E CONFIGURAÇÕES
+# ============================================
+
+# Arquivos de ambiente (.env com senhas)
+.env
+.env.local
+.env.*.local
+
+# Arquivos de log
+*.log
+logs/
+*.log.*
+
+# Arquivos do sistema operacional
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+*.trashes
+desktop.ini
+
+# ============================================
+# ARQUIVOS GERADOS PELO PROJETO
+# ============================================
+
+# Cache de dependências
+.pip/
+.pip-cache/
+
+# Arquivos de dump de dados
+dump.rdb
+
+# Arquivos de relatórios
+*.pdf
+*.html (mas mantém o README)
+
+# ============================================
+# ESPECÍFICO DO SEU PROJETO (API clientes)
+# ============================================
+
+# Se você gerou algum CSV de teste
+data/
+outputs/
+*.csv
+
+# Backups que você possa ter criado
+*_backup.py
+*_original.py
+*.bak
